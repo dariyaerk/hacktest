@@ -1,0 +1,413 @@
+{
+  "meta": {
+    "api_version": "3.0.19301",
+    "code": 200,
+    "issue_date": "20251018"
+  },
+  "result": {
+    "items": [
+      {
+        "address_name": "Переселенческая street, 35",
+        "building_name": "Грейс Калипсо, СПА-отель",
+        "full_name": "Эстосадок, Грейс Калипсо, СПА-отель",
+        "id": "70000001046294618",
+        "name": "Undersun Калипсо, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Просвещения street, 104а",
+        "id": "70000001028423050",
+        "name": "Грейс Эдем, гостевой дом",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ленина street, 219г",
+        "building_name": "Флора, мини-отель",
+        "full_name": "Сочи, Флора, мини-отель",
+        "id": "4222652931639707",
+        "name": "Флора, отель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Пугачёва street, 5",
+        "full_name": "Ufa, 5",
+        "id": "70000001101279258",
+        "name": "Гостевой коттедж на Пугачева",
+        "purpose_name": "Cottage",
+        "type": "branch"
+      },
+      {
+        "address_name": "Фрунзе street, 13а",
+        "building_name": "Азалия-Мимоза, отель",
+        "full_name": "Сочи, Азалия-Мимоза, отель",
+        "id": "70000001031737474",
+        "name": "Азалия Янаис, гостиница",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Дачный lane, 4",
+        "building_name": "Апартаменты Манжерок, гостевой дом",
+        "full_name": "Манжерок, Апартаменты Манжерок, гостевой дом",
+        "id": "70000001023288667",
+        "name": "Апартаменты Манжерок, гостевой дом",
+        "purpose_name": "Administrative building",
+        "type": "branch"
+      },
+      {
+        "full_name": "Hotel",
+        "id": "70000001091410246",
+        "name": "Blackwood, шале",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ипподромная 2-я street, 24Б",
+        "full_name": "Perm, 24Б",
+        "id": "2252328095362696",
+        "name": "Толстяк, банно-гостиничный комплекс",
+        "purpose_name": "Banyas, saunas",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ленина street, 256/3",
+        "building_name": "Сансет Хилл, гостиница",
+        "full_name": "Сочи, Сансет Хилл, гостиница",
+        "id": "70000001018602802",
+        "name": "Сансет Хилл, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Набережная street, 15",
+        "full_name": "Chemal, 15",
+        "id": "70000001090583688",
+        "name": "Привет, Чемал!",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Горный lane, 1",
+        "id": "4222652931638719",
+        "name": "Грейс Наири, гостевой дом",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ленина street, 286/4",
+        "building_name": "Амалия, отель",
+        "full_name": "Сочи, Амалия, отель",
+        "id": "4222653931981223",
+        "name": "Грейс Амалия, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_comment": "после красного шлагбаума направо",
+        "address_name": "Дубравная street, 15",
+        "full_name": "15",
+        "id": "70000001061797612",
+        "name": "Odin House",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Лопухинская Мыза Cottage village, 81",
+        "full_name": "81",
+        "id": "70000001053598971",
+        "name": "Скандинавия, вилла",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Казакова street, 425",
+        "full_name": "Voronezh, 425",
+        "id": "70000001094708023",
+        "name": "На Воде, баня с чаном",
+        "purpose_name": "Banyas, saunas",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чкалова street, 34/2",
+        "full_name": "Sochi, 34/2",
+        "id": "70000001089080985",
+        "name": "Л Этуаль, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж; вход со двора",
+        "address_name": "Каменноостровский avenue, 39",
+        "id": "70000001053096037",
+        "name": "Акме Петроградская",
+        "type": "branch"
+      },
+      {
+        "address_name": "Спортивный lane, 22",
+        "building_name": "Усадьба Кругловых, база отдыха",
+        "full_name": "Чепош, Усадьба Кругловых, база отдыха",
+        "id": "3800440466586662",
+        "name": "Усадьба Кругловых",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Жуковского street, 8",
+        "full_name": "Novosibirsk, 8",
+        "id": "70000001044184018",
+        "name": "Аренда0.рф, компания по аренде гостевых домов",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чемальский тракт 10 км, 1/1",
+        "building_name": "Чепош Парк, семейный отель",
+        "full_name": "Чепош, Чепош Парк, семейный отель",
+        "id": "70000001023728700",
+        "name": "Чепош парк, парк-отель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Палисадная street, 55",
+        "full_name": "Moscow, 55",
+        "id": "70000001093626544",
+        "name": "Сказка в Мещерском лесу",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Советская street, 47",
+        "full_name": "Yoshkar-Ola, 47",
+        "id": "9852153466234630",
+        "name": "Карелия, банный комплекс",
+        "purpose_name": "Banyas, saunas",
+        "type": "branch"
+      },
+      {
+        "full_name": "Hotel",
+        "id": "70000001091426748",
+        "name": "Дух леса, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Южных культур street, 30",
+        "building_name": "Вилла Валентина, гостевой дом",
+        "full_name": "Сириус, Вилла Валентина, гостевой дом",
+        "id": "70000001069407948",
+        "name": "Вилла Валентина",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Верхний lane, 63",
+        "full_name": "Yekaterinburg, 63",
+        "id": "1267165676492209",
+        "name": "Акватория, компания по аренде коттеджей",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Озеро Тургояк, 9Б",
+        "full_name": "Miass, 9Б",
+        "id": "70000001070542401",
+        "name": "Тургояк holiday, база отдыха",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мира street, 31Б",
+        "building_name": "Афалина, гостевой дом",
+        "full_name": "Сочи, Афалина, гостевой дом",
+        "id": "70000001007444004",
+        "name": "Афалина, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "full_name": "Hotel",
+        "id": "70000001091434110",
+        "name": "Миррос Axis-River Архыз, гостевой дом-шале",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Будённого street, 215а",
+        "full_name": "215а",
+        "id": "70000001081664634",
+        "name": "Familia, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Сортавальское freeway, 35",
+        "id": "70000001098321343",
+        "name": "Ахинкоски",
+        "type": "branch"
+      },
+      {
+        "address_name": "Центральная street, 1/1",
+        "full_name": "Парк Долина Нарзанов",
+        "id": "70000001091408450",
+        "name": "Долина Нарзанов, экопарк и база отдыха",
+        "type": "branch"
+      },
+      {
+        "address_name": "Маршала Жукова avenue, 79",
+        "full_name": "Volgograd, 79",
+        "id": "70000001061630352",
+        "name": "Grant House, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Жемчужная street, 6/5",
+        "full_name": "Sochi, 6/5",
+        "id": "70000001050864321",
+        "name": "Замок на Жемчужной, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ружейная street, 70",
+        "full_name": "70",
+        "id": "70000001068619616",
+        "name": "Villa Maria club, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж",
+        "address_name": "Кишиневская street, 6",
+        "building_name": "КУБ, отель",
+        "full_name": "Сочи, КУБ, отель",
+        "id": "70000001020243091",
+        "name": "Куб, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Эльбрусская street, 50",
+        "full_name": "50",
+        "id": "70000001091404023",
+        "name": "Вижу горы, экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "full_name": "Recreation center",
+        "id": "70000001082683449",
+        "name": "Винокуровский источник, термальный комплекс",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Садовая street, 131",
+        "full_name": "131",
+        "id": "70000001035965747",
+        "name": "На Пихте, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Эльбрусская street, 4Б",
+        "full_name": "4Б",
+        "id": "70000001091405127",
+        "name": "Pine Wood, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Калинная street, 2",
+        "full_name": "2",
+        "id": "70000001045614804",
+        "name": "Kedrovka, загородный отель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Серовский тракт 121 километр, 1",
+        "id": "70000001017390218",
+        "name": "Дом вкуса",
+        "type": "branch"
+      },
+      {
+        "address_name": "Курортный avenue, 72/7",
+        "building_name": "Вилла Анна, гостиничный комплекс",
+        "full_name": "Сочи, Вилла Анна, гостиничный комплекс",
+        "id": "4222652931637316",
+        "name": "Вилла Анна, бутик-отель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Грушевая street, 30",
+        "building_name": "Gold beach, апартаменты",
+        "full_name": "Находка, Gold beach, апартаменты",
+        "id": "70000001061827169",
+        "name": "Gold beach",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Приморское Кольцо street, 6",
+        "full_name": "Artem, 6",
+        "id": "70000001041083025",
+        "name": "Озёра, парк отдыха",
+        "purpose_name": "Administrative building",
+        "type": "branch"
+      },
+      {
+        "address_name": "Богдана Хмельницкого lane, 18",
+        "building_name": "Лариса, гостевой дом",
+        "full_name": "Сочи, Лариса, гостевой дом",
+        "id": "70000001029695845",
+        "name": "Лариса, гостевой дом",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Благодатная street, 18",
+        "full_name": "18",
+        "id": "70000001095176863",
+        "name": "Villa sofia",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж",
+        "address_name": "Большая Ордынка street, 62 ст1",
+        "id": "4504127908386889",
+        "name": "Ордо, гостевой дом",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ново-Трактовая street, 24",
+        "full_name": "24",
+        "id": "70000001081206829",
+        "name": "Family house, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чебаркуль-Миасс 6км Highway, 5а",
+        "full_name": "Chebarkul, 5а",
+        "id": "70000001037308009",
+        "name": "Elovoe, скандинавский парк-отель",
+        "purpose_name": "Health improvement center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Просвещения street, 180",
+        "full_name": "Sochi, 180",
+        "id": "70000001099689938",
+        "name": "Восемь ветров, гостевой дом",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      }
+    ],
+    "total": 3028
+  }
+}

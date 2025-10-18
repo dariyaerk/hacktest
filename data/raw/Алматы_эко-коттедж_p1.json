@@ -1,0 +1,380 @@
+{
+  "meta": {
+    "api_version": "3.0.19301",
+    "code": 200,
+    "issue_date": "20251018"
+  },
+  "result": {
+    "items": [
+      {
+        "address_name": "Алтика territory, 1",
+        "building_name": "Алтика, ЭКО-отель",
+        "full_name": "Усть-Муны, Алтика, ЭКО-отель",
+        "id": "3800440466595084",
+        "name": "Алтика, экоотель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Заречная street, 42",
+        "full_name": "Arshan, 42",
+        "id": "70000001090115859",
+        "name": "Villa Malina, экоотель",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Большая Волга street, 4",
+        "id": "70000001075326639",
+        "name": "The Камский, экоотель",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мирамирам territory, 1",
+        "id": "70000001078816902",
+        "name": "МираМирам, экоотель",
+        "type": "branch"
+      },
+      {
+        "address_name": "Коровники street, 14",
+        "full_name": "Suzdal, 14",
+        "id": "70000001051028138",
+        "name": "Горячие ключи, экоотель",
+        "purpose_name": "Administrative building",
+        "type": "branch"
+      },
+      {
+        "address_comment": "слева от въезда на территорию",
+        "address_name": "Чемальский тракт 2 км, 2",
+        "building_name": "Кедровый остров, база отдыха",
+        "full_name": "Усть-Сема, Кедровый остров, база отдыха",
+        "id": "3800440466600412",
+        "name": "Кедровый Остров, экоотель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Центральная street, 42",
+        "id": "3800440466573426",
+        "name": "Чемал, экоотель",
+        "type": "branch"
+      },
+      {
+        "address_name": "Архызское лесничество territory, 18в/35",
+        "full_name": "Arkhyz, 18в/35",
+        "id": "70000001091431175",
+        "name": "Горы Village, экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Славского street, 3",
+        "full_name": "Belokurikha, 3",
+        "id": "70000001023134256",
+        "name": "SPA-Курорт Кедровый, экоотель",
+        "purpose_name": "Health improvement center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Трактовая street, 84",
+        "full_name": "84",
+        "id": "70000001040161943",
+        "name": "Каяк, экоотель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Пролетарская street, 121",
+        "full_name": "Масловка, Эко-отель Масловка",
+        "id": "70000001077149346",
+        "name": "Масловка, эко-отель",
+        "type": "branch"
+      },
+      {
+        "address_name": "Придорожная street, 18",
+        "full_name": "18",
+        "id": "70000001075272056",
+        "name": "Сосны 3*, экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "1",
+        "building_name": "Бертка, экоотель",
+        "full_name": "Бертка, экоотель",
+        "id": "70000001037576821",
+        "name": "Бертка, экоотель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Эльбрусская street, 50",
+        "full_name": "50",
+        "id": "70000001091404023",
+        "name": "Вижу горы, экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "АмурГлэмпинг territory, 1",
+        "full_name": "Blagoveshchensk, 1",
+        "id": "70000001068256972",
+        "name": "АмурГлэмпинг, экоотель",
+        "purpose_name": "Campsite",
+        "type": "branch"
+      },
+      {
+        "address_name": "Советская, 135а",
+        "id": "70000001057530259",
+        "name": "Усадьба Сукко, экоотель",
+        "type": "branch"
+      },
+      {
+        "address_name": "Тёплое Озеро territory, 158",
+        "full_name": "158",
+        "id": "70000001069869454",
+        "name": "Тёплое озеро, экоотель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Зеленая street, 4Б",
+        "full_name": "4Б",
+        "id": "70000001078586115",
+        "name": "Климовцы, эко-отель",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "full_name": "Hotel",
+        "id": "70000001084449861",
+        "name": "Guzeriple-village, экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Юртокская street, 3Б",
+        "building_name": "Галактика, экоотель",
+        "full_name": "Артыбаш, Галактика, экоотель",
+        "id": "70000001082011088",
+        "name": "Галактика, экоотель",
+        "purpose_name": "Administrative building",
+        "type": "branch"
+      },
+      {
+        "address_name": "Рюттю -, 31",
+        "id": "70000001103408279",
+        "name": "Someroya, экоотель",
+        "type": "branch"
+      },
+      {
+        "address_name": "Солнечная street, 139",
+        "building_name": "Malina, экоотель",
+        "full_name": "Малеванный, Malina, экоотель",
+        "id": "70000001063396103",
+        "name": "Malina, экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Рауталахти -, 2",
+        "full_name": "2",
+        "id": "70000001079006667",
+        "name": "Раута, эко-отель",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Молодёжная street, 49",
+        "full_name": "49",
+        "id": "70000001102608946",
+        "name": "Эко-отель",
+        "purpose_name": "Building under construction",
+        "type": "branch"
+      },
+      {
+        "address_name": "Пчеловодов street, 59",
+        "building_name": "Ореховая роща, гостевой дом",
+        "full_name": "Красная Поляна, Ореховая роща, гостевой дом",
+        "id": "70000001079810841",
+        "name": "Pine River Красная Поляна, экоотель и глэмпинг",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Вячеслава Шишкова street, 33/1",
+        "building_name": "Алтай, арт-эко-отель",
+        "full_name": "Бийск, Алтай, арт-эко-отель",
+        "id": "2815278048246197",
+        "name": "Алтай, арт-экоотель",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Р-217 125 километр, 1",
+        "full_name": "1",
+        "id": "70000001032869377",
+        "name": "Эко",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "address_name": "Шейнкмана street, 113",
+        "full_name": "Yekaterinburg, 113",
+        "id": "1267165676582862",
+        "name": "УГМК-Здоровье, медицинский центр",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Р-22 678 километр, 1",
+        "full_name": "1",
+        "id": "70000001032871212",
+        "name": "Эко, АЗС",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "full_name": "Dombay, Hotel",
+        "id": "70000001091434639",
+        "name": "Шато Леопард, гостиничный комплекс",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж",
+        "address_name": "Даурская street, 12",
+        "full_name": "Kazan, 12",
+        "id": "2956015536539185",
+        "name": "Корл, многопрофильный медицинский центр",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Техническая street, 10а",
+        "full_name": "Saratov, 10а",
+        "id": "6052240280258582",
+        "name": "Клиника доктора Парамонова",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Большевистская street, 103",
+        "id": "70000001094309511",
+        "name": "Клиника Претор, многопрофильный медицинский центр",
+        "type": "branch"
+      },
+      {
+        "address_name": "Некрасова street, 64",
+        "full_name": "64",
+        "id": "70000001030889747",
+        "name": "Эко, АЗС",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "address_name": "Гоголя street, 1а",
+        "full_name": "1а",
+        "id": "70000001056253415",
+        "name": "ЭКО",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "address_name": "Некрасова street, 66Б",
+        "full_name": "66Б",
+        "id": "70000001061618795",
+        "name": "Эко, шиномонтажная мастерская",
+        "purpose_name": "Tyre workshops",
+        "type": "branch"
+      },
+      {
+        "address_name": "Софьи Перовской street, 38",
+        "id": "2393065583257091",
+        "name": "ММЦ Медикал Он Груп-Уфа, медицинский центр",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Ленина avenue, 127",
+        "id": "70000001048037622",
+        "name": "Medbrand, центр междисциплинарной медицины",
+        "type": "branch"
+      },
+      {
+        "address_comment": "5 этаж",
+        "address_name": "Сибирская street, 9/1",
+        "id": "422740746118021",
+        "name": "ЦЕНТР ПЕРИНАТАЛЬНОГО ЗДОРОВЬЯ, медико-диагностический центр",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ленинградский avenue, 37 ст12",
+        "full_name": "Moscow, 37 ст12",
+        "id": "70000001080263940",
+        "name": "СМ-Клиника, центр репродуктивного здоровья",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Рабочего Штаба street, 1/8",
+        "id": "1548640653226500",
+        "name": "Первая мужская клиника",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мичуринский avenue, 31",
+        "full_name": "Moscow, 31",
+        "id": "70000001080942112",
+        "name": "MD GROUP Мичуринский, клинический госпиталь",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Садовническая street, 27 ст8",
+        "full_name": "Moscow, 27 ст8",
+        "id": "70000001055885134",
+        "name": "GMS Clinic Садовническая, медицинский центр",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Бутырская street, 46 к2",
+        "id": "4504127917631388",
+        "name": "Мать и дитя, центр ЭКО",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Можайское freeway, 2",
+        "id": "4504127908566295",
+        "name": "Мать и дитя, центр ЭКО",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж",
+        "address_name": "Завода Серп и Молот route, 3 к2",
+        "id": "70000001031687772",
+        "name": "Мать и дитя, многопрофильная клиника",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мира avenue, 85",
+        "id": "70000001098547072",
+        "name": "Мать и дитя, многопрофильная клиника",
+        "type": "branch"
+      },
+      {
+        "address_name": "Октябрьская street, 58",
+        "full_name": "Unecha, 58",
+        "id": "70000001075946800",
+        "name": "Доверие",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      }
+    ],
+    "total": 48
+  }
+}
