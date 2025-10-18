@@ -1,11 +1,183 @@
 {
   "meta": {
     "api_version": "3.0.19301",
-    "code": 404,
-    "error": {
-      "message": "Results not found",
-      "type": "itemNotFound"
-    },
+    "code": 200,
     "issue_date": "20251018"
+  },
+  "result": {
+    "items": [
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Лазарева street, 66",
+        "id": "70000001036450466",
+        "name": "Rehab fresh bar",
+        "type": "branch"
+      },
+      {
+        "address_name": "Р-217 125 километр, 1",
+        "full_name": "1",
+        "id": "70000001032869377",
+        "name": "Эко",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "address_name": "Шейнкмана street, 113",
+        "full_name": "Yekaterinburg, 113",
+        "id": "1267165676582862",
+        "name": "УГМК-Здоровье, медицинский центр",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж",
+        "address_name": "Даурская street, 12",
+        "full_name": "Kazan, 12",
+        "id": "2956015536539185",
+        "name": "Корл, многопрофильный медицинский центр",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Техническая street, 10а",
+        "full_name": "Saratov, 10а",
+        "id": "6052240280258582",
+        "name": "Клиника доктора Парамонова",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Большевистская street, 103",
+        "id": "70000001094309511",
+        "name": "Клиника Претор, многопрофильный медицинский центр",
+        "type": "branch"
+      },
+      {
+        "address_name": "Р-22 678 километр, 1",
+        "full_name": "1",
+        "id": "70000001032871212",
+        "name": "Эко, АЗС",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "full_name": "Dombay, Hotel",
+        "id": "70000001091434639",
+        "name": "Шато Леопард, гостиничный комплекс",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Софьи Перовской street, 38",
+        "id": "2393065583257091",
+        "name": "ММЦ Медикал Он Груп-Уфа, медицинский центр",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Ленина avenue, 127",
+        "id": "70000001048037622",
+        "name": "Medbrand, центр междисциплинарной медицины",
+        "type": "branch"
+      },
+      {
+        "address_comment": "5 этаж",
+        "address_name": "Сибирская street, 9/1",
+        "id": "422740746118021",
+        "name": "ЦЕНТР ПЕРИНАТАЛЬНОГО ЗДОРОВЬЯ, медико-диагностический центр",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ленинградский avenue, 37 ст12",
+        "full_name": "Moscow, 37 ст12",
+        "id": "70000001080263940",
+        "name": "СМ-Клиника, центр репродуктивного здоровья",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Рабочего Штаба street, 1/8",
+        "id": "1548640653226500",
+        "name": "Первая мужская клиника",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мичуринский avenue, 31",
+        "full_name": "Moscow, 31",
+        "id": "70000001080942112",
+        "name": "MD GROUP Мичуринский, клинический госпиталь",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Садовническая street, 27 ст8",
+        "full_name": "Moscow, 27 ст8",
+        "id": "70000001055885134",
+        "name": "GMS Clinic Садовническая, медицинский центр",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      },
+      {
+        "address_name": "Некрасова street, 64",
+        "full_name": "64",
+        "id": "70000001030889747",
+        "name": "Эко, АЗС",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "address_name": "Гоголя street, 1а",
+        "full_name": "1а",
+        "id": "70000001056253415",
+        "name": "ЭКО",
+        "purpose_name": "Petrol station",
+        "type": "branch"
+      },
+      {
+        "address_name": "Некрасова street, 66Б",
+        "full_name": "66Б",
+        "id": "70000001061618795",
+        "name": "Эко, шиномонтажная мастерская",
+        "purpose_name": "Tyre workshops",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Бутырская street, 46 к2",
+        "id": "4504127917631388",
+        "name": "Мать и дитя, центр ЭКО",
+        "type": "branch"
+      },
+      {
+        "address_comment": "1 этаж",
+        "address_name": "Можайское freeway, 2",
+        "id": "4504127908566295",
+        "name": "Мать и дитя, центр ЭКО",
+        "type": "branch"
+      },
+      {
+        "address_comment": "2 этаж",
+        "address_name": "Завода Серп и Молот route, 3 к2",
+        "id": "70000001031687772",
+        "name": "Мать и дитя, многопрофильная клиника",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мира avenue, 85",
+        "id": "70000001098547072",
+        "name": "Мать и дитя, многопрофильная клиника",
+        "type": "branch"
+      },
+      {
+        "address_name": "Октябрьская street, 58",
+        "full_name": "Unecha, 58",
+        "id": "70000001075946800",
+        "name": "Доверие",
+        "purpose_name": "Medical facility",
+        "type": "branch"
+      }
+    ],
+    "total": 23
   }
 }

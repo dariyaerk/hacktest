@@ -12,14 +12,8 @@
         "name": "Republic of Аltai",
         "subtype": "region",
         "type": "adm_div"
-      },
-      {
-        "address_name": "Карачаевская street, 61Б",
-        "id": "70000001092488121",
-        "name": "Mountain, кофейня",
-        "type": "branch"
       }
     ],
-    "total": 2
+    "total": 1
   }
 }

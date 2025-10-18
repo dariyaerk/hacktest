@@ -1,11 +1,279 @@
 {
   "meta": {
     "api_version": "3.0.19301",
-    "code": 404,
-    "error": {
-      "message": "Results not found",
-      "type": "itemNotFound"
-    },
+    "code": 200,
     "issue_date": "20251018"
+  },
+  "result": {
+    "items": [
+      {
+        "address_comment": "мыс Лукина, бухта Алеут",
+        "address_name": "Зарубино -, 1 ст1",
+        "full_name": "Глэмпинг \"Джугди\"",
+        "id": "70000001061688506",
+        "name": "Джугди, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Береговая street, 26",
+        "full_name": "26",
+        "id": "70000001091452477",
+        "name": "For-rest, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Ключевая street, 15",
+        "full_name": "15",
+        "id": "70000001080533346",
+        "name": "Ночевали, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Старателей street, 1/1",
+        "full_name": "Pervouralsk, 1/1",
+        "id": "70000001054348370",
+        "name": "Сила леса, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "А-376 км route, ст1",
+        "id": "70000001065388507",
+        "name": "Заповедные места, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "full_name": "Object",
+        "id": "70000001100247408",
+        "name": "Точка Немо, глэмпинг",
+        "purpose_name": "Object",
+        "type": "branch"
+      },
+      {
+        "id": "70000001076512947",
+        "name": "Камышла Парк, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Карла Маркса street, 37Б",
+        "full_name": "Teberda, 37Б",
+        "id": "70000001091427705",
+        "name": "Art House, база отдыха",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чемальский тракт 56 км, 8",
+        "full_name": "8",
+        "id": "70000001060392554",
+        "name": "Точка в горах Алтая, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Защитников Кавказа street, 65е",
+        "id": "70000001060387325",
+        "name": "Дзен, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чуйский тракт 836 километр, 1",
+        "building_name": "Мир Алтай, эко-отель",
+        "full_name": "Мир Алтай, эко-отель",
+        "id": "70000001042532542",
+        "name": "Мир Алтай, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Защитников Кавказа street, 65",
+        "full_name": "Krasnaya Polyana, 65",
+        "id": "70000001099859789",
+        "name": "Экосказка, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Массив земельных участков Прогресский street, 1",
+        "full_name": "Глэмпинг ЕвроПарк",
+        "id": "70000001065449960",
+        "name": "ЕвроПарк, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Оськина street, 85",
+        "full_name": "85",
+        "id": "70000001083926301",
+        "name": "Дикий дом, глэмпинг",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Янтарная street, 4",
+        "full_name": "4",
+        "id": "70000001093689537",
+        "name": "Country Vill, глэмпинг",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "full_name": "Object",
+        "id": "70000001091378416",
+        "name": "Джунгли Протоки, глэмпинг",
+        "purpose_name": "Object",
+        "type": "branch"
+      },
+      {
+        "address_name": "Защитников Кавказа street, 76",
+        "id": "70000001104031996",
+        "name": "Дзен Рикавери, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "ДНП Посёлок Озёрный territory, 171/1",
+        "full_name": "171/1",
+        "id": "70000001066982178",
+        "name": "Страна Оз, глэмпинг",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Подгорная street, 1г",
+        "building_name": "Подгорный, глэмпинг",
+        "full_name": "Манжерок, Подгорный, глэмпинг",
+        "id": "70000001059192816",
+        "name": "Подгорный, глэмпинг",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "full_name": "Detached house",
+        "id": "70000001103486135",
+        "name": "Вятские домики, глэмпинг",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "full_name": "Kirov, Detached house",
+        "id": "70000001103076539",
+        "name": "Ваша дача, глэмпинг",
+        "purpose_name": "Detached house",
+        "type": "branch"
+      },
+      {
+        "address_name": "Советская street, 11а",
+        "id": "70000001094992140",
+        "name": "Янисйоки, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Калабадка street, 56/9",
+        "id": "70000001063511936",
+        "name": "Sup Marina Glamping, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Заречная street, 9",
+        "full_name": "9",
+        "id": "70000001098200487",
+        "name": "Глэмпинг",
+        "purpose_name": "Object",
+        "type": "branch"
+      },
+      {
+        "address_name": "Защитников Кавказа street, 74/2",
+        "id": "70000001104469668",
+        "name": "Дзен, глэмпинг",
+        "type": "branch"
+      },
+      {
+        "address_name": "Мыс Пещурова territory, 1",
+        "full_name": "Nakhodka, 1",
+        "id": "70000001080748992",
+        "name": "Cosmos Atmosfera Primorye Resort, глэмпинг-отель",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "address_name": "Октябрьская street, 64",
+        "full_name": "64",
+        "id": "70000001069927721",
+        "name": "Жёлуди, глэмпинг парк",
+        "purpose_name": "Recreation center",
+        "type": "branch"
+      },
+      {
+        "full_name": "Горно-Алтайск, Койон, база агротуризма",
+        "id": "70000001075755979",
+        "name": "Койон, глэмпинг-турбаза",
+        "type": "branch"
+      },
+      {
+        "address_name": "Защитный -, 2 ст1",
+        "id": "70000001059099976",
+        "name": "Точка Немо, яхтенный глэмпинг-парк",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чемальский тракт 13 км, 4",
+        "building_name": "Берель, парк-отель",
+        "full_name": "Берель, парк-отель",
+        "id": "70000001062849123",
+        "name": "Берель, парк-отель, глэмпинг, гостиница",
+        "purpose_name": "Campsite",
+        "type": "branch"
+      },
+      {
+        "address_name": "Пчеловодов street, 59",
+        "building_name": "Ореховая роща, гостевой дом",
+        "full_name": "Красная Поляна, Ореховая роща, гостевой дом",
+        "id": "70000001079810841",
+        "name": "Pine River Красная Поляна, экоотель и глэмпинг",
+        "purpose_name": "Hotel",
+        "type": "branch"
+      },
+      {
+        "address_name": "Юртокская street, 18",
+        "building_name": "Княжий двор, турбаза",
+        "full_name": "Артыбаш, Княжий двор, турбаза",
+        "id": "70000001030126084",
+        "name": "Телецкое, глэмпинг-усадьба",
+        "purpose_name": "Campsite",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чемальский тракт 44 км, 3",
+        "full_name": "3",
+        "id": "3800440466609060",
+        "name": "Иткая, конная база и глэмпинг-парк",
+        "purpose_name": "Object",
+        "type": "branch"
+      },
+      {
+        "address_name": "Кирьявалахти -, ст2",
+        "id": "70000001101963620",
+        "name": "Глэмпинг у озера",
+        "type": "branch"
+      },
+      {
+        "address_name": "Чуйский тракт 512 км, 1",
+        "building_name": "Чедоев Привал, туристическая стоянка",
+        "full_name": "Чедоев Привал, туристическая стоянка",
+        "id": "3800440466612048",
+        "name": "Чедоев Привал, конная база и глэмпинг",
+        "purpose_name": "Camping site",
+        "type": "branch"
+      },
+      {
+        "full_name": "Cafe, bar",
+        "id": "70000001099795835",
+        "name": "10 Богов, глэмпинг, база отдыха и кафе",
+        "purpose_name": "Cafe, bar",
+        "type": "branch"
+      }
+    ],
+    "total": 36
   }
 }
